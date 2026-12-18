@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#ffffff" />
+  <rect x="28" y="28" width="456" height="456" rx="44" fill="#ffffff" stroke="#000000" stroke-width="20" />
+  <circle cx="256" cy="256" r="168" fill="#ffffff" stroke="#000000" stroke-width="18" />
+  <circle cx="256" cy="256" r="142" fill="none" stroke="#000000" stroke-width="8" />
+  <text x="256" y="318" text-anchor="middle" font-family="'Noto Serif CJK SC', 'Songti SC', 'SimSun', serif" font-size="196" font-weight="700" fill="#000000">帥</text>
+</svg>

@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+/* E-Ink Hardware Optimization:
+   - Strictly disable all animations and transitions to prevent ghosting and save battery.
+   - Disable double-tap zoom and text selection for responsive touchscreen play on Boox tablets.
+*/
+*,
+*::before,
+*::after {
+  transition: none !important;
+  animation: none !important;
+  scroll-behavior: auto !important;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  -webkit-user-select: none;
+  font-family: -apple-system, BlinkMacSystemFont, "Noto Sans CJK SC", "Segoe UI", system-ui, sans-serif;
+}
+
+.hanzi-font {
+  font-family: "Noto Serif CJK SC", "Noto Serif SC", "Songti SC", "STSong", "SimSun", "PMingLiU", Georgia, serif;
+}

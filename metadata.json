@@ -1,0 +1,6 @@
+{
+  "name": "InkXiangqi — E-Ink Chinese Chess",
+  "description": "High-contrast, zero-animation offline Chinese Chess (Xiangqi) built specifically for E-Ink Android tablets like Boox Note 10.3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
