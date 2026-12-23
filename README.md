@@ -83,6 +83,17 @@ npm run preview
 
 ---
 
+## Deploy with GitHub Pages
+
+A GitHub Actions workflow is included at `.github/workflows/deploy.yml` to build and deploy InkXiangqi automatically on every push to `main`.
+
+1. Push this repository to GitHub (if you haven't already).
+2. In your GitHub repository, go to **Settings → Pages**.
+3. Under **Build and deployment → Source**, select **GitHub Actions**.
+4. Open the **Actions** tab (or push a commit to `main`) — the workflow will automatically configure the repository base path, build the PWA, and publish it for free.
+
+---
+
 ## Project Structure
 
 ```text
